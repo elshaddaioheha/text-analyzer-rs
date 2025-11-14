@@ -5,7 +5,7 @@ edition = "2021"
 description = "A high-speed text analyzer for sermons, lectures, and study notes"
 authors = ["Oheha"]
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/elshaddaioheha/text-analyzer"
+repository = "https://github.com/elshaddaioheha/text-analyzer-rs"
 keywords = ["text", "analyzer", "sermon", "scripture", "analysis"]
 categories = ["command-line-utilities", "text-processing"]
 

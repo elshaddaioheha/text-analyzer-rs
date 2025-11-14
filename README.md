@@ -18,8 +18,8 @@ A high-speed command-line text analyzer designed for analyzing sermons, lectures
 
 ```bash
 # Clone the repository
-git clone https://github.com/elshaddaioheha/text-analyzer.git
-cd text-analyzer
+git clone https://github.com/elshaddaioheha/text-analyzer-rs.git
+cd text-analyzer-rs
 
 # Build the project
 cargo build --release
