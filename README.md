@@ -115,8 +115,3 @@ at your option.
 ## Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Author
-
-Oheha - [GitHub](https://github.com/elshaddaioheha)
-
